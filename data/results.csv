@@ -1,269 +1,262 @@
 symbol,name,exchange,volume_multiple,recent_avg_volume,previous_avg_volume,price_change_pct,last_close,recent_avg_dollar_volume,is_spac_like,practical,direction
-YSXT,"YSX Tech. Co., Ltd  - Class A Ordinary Shares",NASDAQ,2092.02,7834610,3745,-23.58,0.917,21700579,False,False,down
-NIVF,NewGenIvf Group Limited - Class A Ordinary Shares,NASDAQ,1527.14,22059085,14445,-99.9,0.017,2895011,False,False,down
-ESYN,EnerSyn Global Inc. - Common Stock,NASDAQ,1253.45,4205335,3355,-16.0,1.05,11927385,False,False,down
-JEM,707 Cayman Holdings Limited - Class A Ordinary Shares,NASDAQ,1055.5,12180430,11540,-82.64,0.466,109465758,False,False,down
-FCHL,Fitness Champs Holdings Limited - Ordinary Shares,NASDAQ,876.74,1581063,1803,-99.5,0.57,2948994,False,False,down
-IMCC,IM Cannabis Corp. - Common Shares,NASDAQ,561.71,13585855,24187,-66.36,0.541,6898369,False,False,down
-ZCMD,Zhongchao Inc. - Class A Ordinary Shares,NASDAQ,529.29,734308,1387,-97.61,1.72,2986702,False,False,down
-BGLC,BioNexus Gene Lab Corp - Common stock,NASDAQ,506.11,3150510,6225,-20.98,0.58,3962019,False,False,down
-BOXL,Boxlight Corporation - Class A Common Stock,NASDAQ,375.92,6813495,18125,-92.28,0.147,2213947,False,False,down
-QXL,Quantum X Labs Inc. - Common Stock,NASDAQ,307.29,7806770,25405,-21.65,2.515,32656848,False,False,down
-EVRL,Everli Global Holdings - Class A Common Stock,NASDAQ,293.61,15538015,52920,-94.97,0.42,15777267,False,False,down
-UK,Ucommune International Ltd  - Class A Ordinary Shares,NASDAQ,275.84,3459010,12540,-80.83,0.232,2112371,False,False,down
-XPON,"Expion Energy, Inc. - Common Stock",NASDAQ,213.0,3103465,14570,-25.35,1.62,6494735,False,False,down
-NXAT,Nexus Advanced Technologies Inc. - Ordinary Shares,NASDAQ,160.93,32738005,203435,-4.87,0.293,18318829,False,False,down
-SXTC,"China SXT Pharmaceuticals, Inc. - Class A Ordinary Shares",NASDAQ,150.78,19691805,130600,-99.05,0.027,6056058,False,False,down
-MIRA,"MIRA Pharmaceuticals, Inc. - Common Stock",NASDAQ,150.71,23891390,158525,-82.23,0.105,3366101,False,False,down
-MYSE,"Myseum.AI, Inc. - Common Stock",NASDAQ,149.1,4001835,26840,-36.3,0.586,5206574,False,False,down
-NXL,"Nexalin Technology, Inc. - Common Stock",NASDAQ,143.05,3479790,24325,-29.86,1.01,4974607,False,False,down
-PDC,Perpetuals.com Ltd - American Depositary Shares,NASDAQ,143.02,11218540,78440,-67.56,0.425,8621336,False,False,down
-XHG,XChange TEC.INC - American Depositary Shares,NASDAQ,137.24,5660400,41245,-89.3,0.366,21380220,False,False,down
-FBLG,"FibroBiologics, Inc. - Common Stock",NASDAQ,128.38,10142380,79005,-95.0,0.042,784875,False,False,down
-TRNR,Interactive Strength Inc. - Common Stock,NASDAQ,125.3,6474620,51675,-89.29,0.084,1305003,False,False,down
-OXBR,Oxbridge Re Holdings Limited - Ordinary Shares,NASDAQ,122.87,2026070,16490,-39.31,0.437,1612482,False,False,down
-CGTL,Creative Global Technology Holdings Limited - Class A Ordinary Shares,NASDAQ,117.37,668410,5695,-42.29,1.46,1311694,False,False,down
-JUNS,"Jupiter Neurosciences, Inc. - Common Stock",NASDAQ,112.1,2049695,18285,-34.14,1.001,2440127,False,False,down
-OLOX,Olenox Industries Inc. - Common Stock,NASDAQ,110.46,58120215,526185,-73.04,0.182,14023380,False,False,down
-MBIO,"Mustang Bio, Inc. - Common Stock",NASDAQ,110.46,3792755,34335,-37.89,0.236,900330,False,False,down
-RNAQ,Rainier Acquisition Corporation - Class A Ordinary Shares,NASDAQ,108.91,43020,395,0.5,10.07,431999,True,False,flat_up
-NRSN,NeuroSense Therapeutics Ltd. - Ordinary Shares,NASDAQ,100.23,4430495,44205,-47.45,0.72,7671382,False,False,down
-TPST,"Tempest Therapeutics, Inc. - Common Stock",NASDAQ,96.51,20680935,214280,-16.18,0.259,9260673,False,False,down
-FOFO,"Hang Feng Technology Innovation Co., Ltd. - Class A Ordinary Shares",NASDAQ,87.64,1056090,12050,-85.11,0.241,1232160,False,False,down
-AMOD,"Alpha Modus Holdings, Inc. - Class A Common Stock",NASDAQ,82.05,61355025,747735,-93.1,0.054,6466799,False,False,down
-SVAQ,Silicon Valley Acquisition Corp. - Class A Ordinary Shares,NASDAQ,81.37,965825,11870,1.28,10.32,10125690,True,False,flat_up
-KAPA,"Kairos Pharma, Ltd. Common Stock",NYSE American,72.58,4709340,64885,-60.23,0.175,1329985,False,False,down
-MOBX,"Mobix Labs, Inc. - Class A Common Stock",NASDAQ,72.17,9730985,134829,-46.53,1.08,17525606,False,False,down
-PPBT,Purple Biotech Ltd. - American Depositary Shares,NASDAQ,71.98,2264980,31465,-67.49,0.556,2420707,False,False,down
-LOOP,"Loop Industries, Inc. - Common Stock",NASDAQ,62.46,30094425,481835,-36.97,0.133,5352663,False,False,down
-TWG,Top Wealth Group Holding Limited - Class A Ordinary Shares,NASDAQ,61.77,7583255,122767,-31.84,1.52,22019597,False,False,down
-ZJK,"ZJK Industrial Co., Ltd. - Class A Ordinary Shares",NASDAQ,56.07,553370,9870,-11.0,0.89,512787,False,False,down
-GVH,Globavend Holdings Limited - Ord Shares,NASDAQ,53.18,1975895,37155,-14.89,0.749,2067660,False,False,down
-RETO,"ReTo Eco-Solutions, Inc. - Class A Shares",NASDAQ,51.58,28456050,551680,-97.1,0.141,50815539,False,False,down
-BYSI,"BeyondSpring, Inc. - Ordinary Shares",NASDAQ,50.3,7257750,144275,-7.28,0.42,3822019,False,False,down
-JTAI,Jet.AI Inc. - Common Stock,NASDAQ,48.13,3011435,62570,-63.0,0.259,1349448,False,False,down
-SEAT,Vivid Seats Inc. - Class A common stock,NASDAQ,48.1,6736050,140035,-11.72,1.13,13942924,False,False,down
-OLB,"The OLB Group, Inc. - Common Stock",NASDAQ,45.91,27235105,593210,-11.85,0.1383,5761771,False,False,down
-EPSM,Epsium Enterprise Limited - Class A Ordinary Shares,NASDAQ,42.54,1388655,32640,2.45,0.67,1421092,False,False,flat_up
-TRUG,"TruGolf Holdings, Inc. - Class A Common Stock",NASDAQ,41.62,6808506,163575,-44.41,0.781,8698213,False,False,down
-AASE,Agassi Sports Entertainment Corp. - Common stock,NASDAQ,41.42,78080,1885,-10.78,4.55,319119,False,False,down
-BAOS,Baosheng Media Group Holdings Limited - Ordinary shares,NASDAQ,39.93,5615800,140655,0.0,0.143,906901,False,False,flat_up
-BIAF,"bioAffinity Technologies, Inc. - Common Stock",NASDAQ,38.98,3532940,90645,-29.3,1.52,9035038,False,False,down
-PAAI,"Paradium.AI, Inc. Common Stock",NYSE American,36.59,7040295,192390,-15.22,0.39,4878424,False,False,down
-UCAR,U Power Limited - Class A Ordinary Shares,NASDAQ,36.27,322635,8895,-3.74,3.09,961989,False,False,down
-JAGX,"Jaguar Health, Inc. - Common Stock",NASDAQ,34.6,1239357,35821,-37.68,5.5,13300236,False,False,down
-WNW,Meiwu Technology Company Limited - Ordinary Shares,NASDAQ,34.28,754430,22005,-63.18,0.777,859936,False,False,down
-CWD,CaliberCos Inc. - Class A Common Stock,NASDAQ,33.55,3804465,113380,-10.74,0.324,1043832,False,False,down
-LRE,"Lead Real Estate Co., Ltd - American Depositary Shares",NASDAQ,32.88,168195,5115,-45.94,0.573,112483,False,False,down
-VWAV,"VisionWave Holdings, Inc. - Common Stock",NASDAQ,32.85,545625,16610,-99.19,1.26,3207709,False,False,down
-BGL,Blue Gold Limited - Class A ordinary shares,NASDAQ,32.52,1704207,52398,-82.11,0.34,4198183,False,False,down
-LVWR,"LiveWire Group, Inc. Common Stock",NYSE,31.98,22353050,698965,-27.03,0.27,13054564,False,False,down
-OBAI,"Our Bond, Inc. - Common Stock",NASDAQ,31.51,3330530,105700,-89.61,0.16,717006,False,False,down
-FFAI,Faraday Future Intelligent Electric Inc. - Class A Common Stock,NASDAQ,31.34,78582550,2507240,-41.3,0.081,9526962,False,False,down
-OPTT,"Ocean Power Technologies, Inc. Common Stock",NYSE American,31.19,10967612,351610,-87.73,0.26,2979439,False,False,down
-BFRG,"Bullfrog AI Holdings, Inc. - Common Stock",NASDAQ,30.95,479078,15480,-50.24,2.09,1515128,False,False,down
-BDRX,Biodexa Pharmaceuticals plc - American Depositary Shares,NASDAQ,30.76,788040,25615,-51.74,0.982,1184462,False,False,down
-YXT,YXT.COM GROUP HOLDING LIMITED - American Depository Shares,NASDAQ,29.59,570690,19285,-15.41,0.752,715912,False,False,down
-DWTX,"Dogwood Therapeutics, Inc.  - Common Stock",NASDAQ,28.87,3193640,110625,-54.72,0.489,2229326,False,False,down
-AMBR,Amber International Holding Limited - American Depositary Shares,NASDAQ,28.09,2389665,85065,-61.31,0.65,3312550,False,False,down
-UFG,Uni-Fuels Holdings Limited - Class A Ordinary Shares,NASDAQ,27.97,2148260,76816,-46.02,1.139,5099236,False,False,down
-GMEX,GMEX ROBOTICS CORPORATION - Class A Ordinary Shares,NASDAQ,27.22,1134977,41698,-90.75,0.538,3186133,False,False,down
-PTIV,Pineapple Financial Inc. Common Stock,NYSE American,26.58,1584170,59605,-45.33,0.328,436410,False,False,down
-ICCM,IceCure Medical Ltd. - Ordinary Shares,NASDAQ,21.2,5230405,246745,-32.04,0.7,5643708,False,False,down
-SCNX,"Scienture Holdings, Inc. - Common Stock",NASDAQ,21.05,608875,28920,-41.57,1.49,1003296,False,False,down
-SRTM,Stratum Holdings Corp. - Common Stock,NASDAQ,20.9,16798950,803914,-93.28,0.078,3184227,False,False,down
-CAQ,Cambridge Acquisition Corp. - Class A Ordinary Shares,NASDAQ,20.73,107294,5175,1.39,10.2,1080551,True,False,flat_up
-EJH,E-Home Household Service Holdings Limited - Ordinary shares,NASDAQ,20.47,224825,10985,-36.73,0.696,197428,False,False,down
-VESI,"Vesicor Therapeutics Holdings, Inc. - Class A Ordinary Shares",NASDAQ,20.38,3521040,172810,-93.12,0.592,3584679,False,False,down
-TAOP,Taoping Inc. - Ordinary Shares,NASDAQ,20.07,1882580,93790,-23.08,0.2,359336,False,False,down
-QSEA,Quartzsea Acquisition Corporation - Ordinary Shares,NASDAQ,19.68,35516,1805,0.09,10.78,383568,True,False,flat_up
-CODX,"Co-Diagnostics, Inc. - Common Stock",NASDAQ,19.36,4433723,229063,-88.38,0.575,5814317,False,False,down
-UYSC,UY Scuti Acquisition Corp. - Ordinary Shares,NASDAQ,18.08,5695,315,0.0,11.04,63083,True,False,flat_up
-MRKR,"Marker Therapeutics, Inc. - Common Stock",NASDAQ,17.81,2157940,121135,2.35,0.87,2756500,False,False,flat_up
-HDRN,"Hadron Energy, Inc. - Common Stock",NASDAQ,17.17,2465820,143625,-54.08,0.214,740014,False,False,down
-TLWR,Talawar Tx Inc. - Common stock,NASDAQ,16.82,47772,2840,-7.71,9.45,486020,False,False,down
-SDOT,Sadot Group Inc. - Common Stock,NASDAQ,15.23,938365,61615,-71.24,1.11,2835578,False,False,down
-IMUX,"Immunic, Inc.  - Common Stock",NASDAQ,15.01,3619115,241110,-89.11,0.819,5792155,False,False,down
-YCBD,"cbdMD, Inc. Common Stock",NYSE American,14.91,2639675,177065,-28.61,0.267,966265,False,False,down
-RKTO,Rocket One Inc. - Common Stock,NASDAQ,14.32,3980380,278015,-12.58,0.264,1175832,False,False,down
-EQS,"Equus Total Return, Inc. Common Stock",NYSE,13.84,109030,7880,-12.96,0.47,56813,False,False,down
-INEO,INNEOVA Holdings Limited - Class A Ordinary Shares,NASDAQ,13.78,40249,2920,-2.51,2.72,98825,False,False,down
-HIT,"Health In Tech, Inc. - Class A Common Stock",NASDAQ,13.51,1058190,78315,-41.32,0.223,266080,False,False,down
-PASW,"Ping An Biomedical Co., Ltd. - Class A Ordinary Shares",NASDAQ,13.07,1451020,111015,-42.16,0.804,1726559,False,False,down
-ISPC,iSpecimen Inc. - Common Stock,NASDAQ,12.77,550564,43099,-52.31,1.525,1546296,False,False,down
-CHAR,Charlton Aria Acquisition Corporation - Class A Ordinary Shares,NASDAQ,12.7,26360,2075,0.55,11.06,291302,True,False,flat_up
-LICN,Lichen International Limited - Class A Ordinary Shares,NASDAQ,12.53,5977102,476835,-29.38,1.13,10090260,False,False,down
-KIDZ,KIDZ AI Inc. - Class B Common Stock,NASDAQ,12.51,902585,72165,-59.25,0.436,781185,False,False,down
-GVAI,Goodvision AI Holding Limited - Class A Ordinary shares,NASDAQ,12.33,140875,11425,-42.21,4.95,890664,False,False,down
-VBIO,"Valion Bio, Inc. - Common stock",NASDAQ,12.27,3253732,265092,-10.36,1.8,5727782,False,False,down
-GDHG,Golden Heaven Group Holdings Ltd.  - Class A Ordinary Shares,NASDAQ,12.17,1619751,133098,-91.94,1.0,3637727,False,False,down
-ICU,SeaStar Medical Holding Corporation - Common Stock,NASDAQ,11.98,3826630,319550,-40.0,0.624,2441029,False,False,down
-AVZO,"Avenzo Therapeutics, Inc. - Common Stock",NASDAQ,11.82,415545,35150,-59.63,6.16,2599209,False,False,down
-FUSE,Fusemachines Inc. - Common stock,NASDAQ,11.58,799865,69060,-48.36,0.157,135864,False,False,down
-LOT,Lotus Technology Inc. - American Depositary Shares,NASDAQ,11.28,5350685,474250,-1.46,0.202,1395800,False,False,down
-GDEV,GDEV Inc. - Ordinary Shares,NASDAQ,10.99,27355,2490,-24.46,6.27,203473,False,False,down
-ENRD,Einride AB - American Depositary Shares,NASDAQ,10.77,838435,77840,-82.14,0.35,426245,False,False,down
-QNME,"Quanome Technologies, Inc. - Common Stock",NASDAQ,10.68,12557005,1175500,-77.24,0.061,1628186,False,False,down
-CSTE,Caesarstone Ltd. - Ordinary Shares,NASDAQ,10.53,1067340,101315,-76.84,0.22,365454,False,False,down
-MXE,"Mexico Equity and Income Fund, Inc. (The) Common Stock",NYSE,9.94,21716,2185,-15.54,10.76,271109,False,False,down
-LOBO,LOBO TECHNOLOGIES LTD. - Class A Ordinary Shares,NASDAQ,9.88,171950,17396,-72.27,0.89,191076,False,False,down
-QCLS,"Q/C Technologies, Inc. - Common Stock",NASDAQ,9.7,3915365,403515,-12.09,0.269,1677853,False,False,down
-JZ,Jianzhi Education Technology Group Company Limited - American Depositary Shares,NASDAQ,9.66,1767395,182870,-6.76,1.38,2499102,False,False,down
-LPAA,Launch One Acquisition Corp. - Class A Ordinary Shares,NASDAQ,9.4,940,100,-0.59,10.98,10321,True,False,down
-AMSS,AMASS Brands Inc. - Common Stock,NASDAQ,9.27,992595,107100,-40.91,0.13,167129,False,False,down
-PWCM,"PowerCompute, Inc. - Common Stock",NASDAQ,9.24,892330,96615,-16.92,0.329,389497,False,False,down
-ARKR,Ark Restaurants Corp. - Common Stock,NASDAQ,9.12,17520,1920,0.93,4.36,80305,False,False,flat_up
-GJP,"Synthetic Fixed-Income Securities, Inc. on behalf of STRATS (SM) Trust for Dominion Resources, Inc. Securities, Series 2005-6, Floating Rate Structured Repackaged Asset-Backed Trust Securities (STRATS) Certificates",NYSE,9.12,365,40,1.33,24.42,8862,False,False,flat_up
-SCII,SC II Acquisition Corp. - Class A ordinary share,NASDAQ,9.02,159371,17675,0.19,10.28,1639211,True,False,flat_up
-INTZ,Intrusion Inc. - Common Stock,NASDAQ,8.97,1929435,215070,-64.1,0.14,366754,False,False,down
-GELS,Gelteq Limited - Ordinary Shares,NASDAQ,8.93,667055,74690,-20.74,0.214,211962,False,False,down
-DETX,"Liberty Defense Holdings, Ltd. - Common Shares",NASDAQ,8.82,189170,21440,-65.59,0.32,82506,False,False,down
-JL,J-Long Group Limited - Class A Ordinary Shares,NASDAQ,8.76,10775,1230,-39.97,2.45,39252,False,False,down
-SNSC,SunScout Holding Limited Class A Ordinary Shares,NYSE American,8.62,503155,58370,-54.84,0.28,186590,False,False,down
-AURE,Aurelion Inc.  - Class A Ordinary Shares,NASDAQ,8.58,1170420,136410,-4.1,0.959,711368,False,False,down
-CDT,CDT Equity Inc. - Common Stock,NASDAQ,8.45,23318210,2758192,-93.88,0.021,1310056,False,False,down
-SVIV,Spring Valley Acquisition Corp. IV - Class A Ordinary Shares,NASDAQ,8.44,118757,14070,0.3,10.08,1193322,True,False,flat_up
-MNDR,Mobile-health Network Solutions - Class A Ordinary Shares,NASDAQ,8.42,4530265,538320,-15.37,0.804,4648729,False,False,down
-MWYN,"Marwynn Holdings, Inc. - Common stock",NASDAQ,8.1,2749050,339320,-54.54,0.591,1800963,False,False,down
-GGR,Gogoro Inc. - Ordinary Shares,NASDAQ,7.93,68980,8700,-33.6,1.65,105411,False,False,down
-RZAI,Roze AI Inc. - Common Shares,NASDAQ,7.92,2425820,306220,-64.49,0.76,2005418,False,False,down
-WTF,Waton Financial Limited - Ordinary Shares,NASDAQ,7.91,149340,18870,-79.75,0.405,117449,False,False,down
-ATLQ,JAB Acquisition Corp I - Class A Ordinary Shares,NASDAQ,7.8,121485,15580,0.5,10.08,1223749,True,False,flat_up
-SMJF,SMJ International Holdings Inc. Class A Ordinary Shares,NYSE American,7.5,647050,86295,-46.83,0.638,402953,False,False,down
-KALA,"KALA BIO, Inc. - Common Stock",NASDAQ,7.49,65455,8735,-55.52,1.45,127279,False,False,down
-AQMS,"Aqua Metals, Inc. - Common Stock",NASDAQ,7.43,248970,33500,-38.24,0.63,169880,False,False,down
-MWG,Multi Ways Holdings Limited Class A Ordinary Shares,NYSE American,7.23,36575,5060,-14.48,1.24,41878,False,False,down
-MTAK,Market Technology Acquisition Corp - Class A Ordinary Shares,NASDAQ,7.21,16150,2240,0.71,9.94,160187,True,False,flat_up
-CABO,"Cable One, Inc. Common Stock",NYSE,7.16,3930200,549110,-8.73,2.51,14202523,False,False,down
-UONEK,"Urban One, Inc.  - Class D Common Stock",NASDAQ,6.96,116830,16785,-63.11,0.76,101237,False,False,down
-LGHL,Lion Group Holding Ltd. - American Depositary Share,NASDAQ,6.96,4489950,645225,-24.07,0.653,3932686,False,False,down
-EMIS,Emmis Acquisition Corp. - Class A Ordinary Share,NASDAQ,6.96,50695,7285,0.39,10.38,525409,True,False,flat_up
-WLYB,"John Wiley & Sons, Inc. Common Stock",NYSE,6.93,1258,181,-9.25,45.35,61846,False,False,down
-AUUD,Auddia Inc. - Common Stock,NASDAQ,6.92,3846812,555667,-75.02,1.08,7062683,False,False,down
-AHMA,Ambitions Enterprise Management Co. L.L.C - Class A Ordinary Shares,NASDAQ,6.84,209990,30720,-26.91,0.641,193848,False,False,down
-WSO.B,"Watsco, Inc. Class B Common Stock",NYSE,6.75,135,20,-12.53,273.98,40393,False,False,down
-CISO,"CISO Global, Inc. - Common Stock",NASDAQ,6.68,3322480,497465,-32.22,0.122,438834,False,False,down
-GSIW,Garden Stage Limited - Class A Ordinary Shares,NASDAQ,6.55,19755,3015,-0.48,10.32,263170,False,False,down
-JYD,Jayud Global Logistics Limited - Class A Ordinary Shares,NASDAQ,6.4,2142450,334535,-72.07,0.236,996182,False,False,down
-ABTS,Abits Group Inc - Ordinary Shares,NASDAQ,6.29,1011622,160929,-88.82,0.75,1945973,False,False,down
-CRE,Cre8 Enterprise Limited - Class A Ordinary Shares,NASDAQ,6.24,1564530,250680,0.41,2.46,5163084,False,False,flat_up
-GENK,"GEN Restaurant Group, Inc. - Class A Common Stock",NASDAQ,6.15,998330,162210,-49.8,0.49,717068,False,False,down
-AGRZ,Agroz Inc. - Class A Ordinary Shares,NASDAQ,6.13,139255,22730,-40.81,1.095,165143,False,False,down
-MTEN,Mingteng International Corporation Inc. - Class A Ordinary Shares,NASDAQ,6.11,321997,52699,-37.42,0.945,353734,False,False,down
-RADX,Radiopharm Theranostics Limited - American Depositary Shares,NASDAQ,6.09,295395,48495,2.48,0.702,235472,False,False,flat_up
-AUC,ATIF Holdings Limited - Ordinary Shares,NASDAQ,6.08,267590,43980,-54.32,3.7,1459554,False,False,down
-FIEE,"FiEE, Inc - Common Stock",NASDAQ,6.08,20765,3415,-14.98,2.44,54843,False,False,down
-IVA,Inventiva S.A. - American Depository Shares,NASDAQ,6.02,15067440,2503225,-80.41,0.664,17680412,False,False,down
-HAIN,"The Hain Celestial Group, Inc. - Common Stock",NASDAQ,5.92,13230665,2234290,-20.0,0.08,1447550,False,False,down
-DUO,Fangdd Network Group Ltd. - Class A Ordinary Shares,NASDAQ,5.83,192495,33000,-22.59,0.418,101019,False,False,down
-DJP,iPath Bloomberg Commodity Index Total Return ETN,NYSE Arca,5.74,186185,32455,-1.21,45.75,8479357,False,False,down
-TRGS,TRG Latin America Acquisitions Corp. - Class A Ordinary Shares,NASDAQ,5.67,87510,15425,0.4,10.05,876115,False,False,flat_up
-PMEC,Primech Holdings Ltd. - Ordinary Shares,NASDAQ,5.57,1205680,216290,-7.02,0.45,589853,False,False,down
-NTHI,"NeOnc Technologies Holdings, Inc. - Common Stock",NASDAQ,5.55,1112460,200610,-26.92,3.04,2517690,False,False,down
-TLIH,Ten-League International Holdings Limited - Ordinary Shares,NASDAQ,5.49,5540,1010,-3.97,5.57,31914,False,False,down
-BCTX,BriaCell Therapeutics Corp. - Common Shares,NASDAQ,5.48,367015,66925,-40.85,1.94,906194,False,False,down
-SPRC,SciSparc Ltd. - Ordinary Shares,NASDAQ,5.47,3660251,668787,-72.22,0.375,2827753,False,False,down
-CURR,Currenc Group Inc. - Ordinary Shares,NASDAQ,5.47,1443065,263595,-68.75,0.6,2021513,False,False,down
-AZIO,"Azio AI Holdings, Inc. - Common stock",NASDAQ,5.42,1533515,282705,-29.09,0.312,642738,False,False,down
-VHUB,"VenHub Global, Inc. - Common Stock",NASDAQ,5.24,711640,135680,-20.0,0.16,125542,False,False,down
-GSUN,Golden Sun Technology Group Limited - Class A Ordinary Shares,NASDAQ,5.14,1895415,369080,-2.74,0.142,298880,False,False,down
-AIFC,AI Financial Corporation - Common Stock,NASDAQ,5.08,103771,20408,-67.5,1.95,312950,False,False,down
-DMAA,Drugs Made In America Acquisition Corp. - Ordinary Shares,NASDAQ,5.08,71235,14015,0.27,10.929,777491,True,False,flat_up
-MLPB,"ETRACS Alerian MLP Infrastructure Index ETN Series B due April 2, 2040",NYSE Arca,5.04,12162,2415,1.13,27.9506,339013,False,False,flat_up
-DFNS,T3 Defense Inc. - Common Stock,NASDAQ,5.03,4284385,851980,-54.38,0.657,4446209,False,False,down
-DLHC,DLH Holdings Corp. - Common Stock,NASDAQ,5.02,57195,11395,-29.12,2.02,116040,False,False,down
-MYND,"Mynd.ai, Inc. American Depositary Shares, each representing seventy-five (75) Class A Ordinary Shares",NYSE American,4.97,2504044,504097,-60.1,0.75,5429827,False,False,down
-SWRD,Stewards Inc - Common Stock,NASDAQ,4.95,1260235,254455,-1.75,2.25,2604508,False,False,down
-MOLN,Molecular Partners AG - American Depositary Shares,NASDAQ,4.89,9440,1930,-16.7,2.22,23990,False,False,down
-LOVE,The Lovesac Company - Common Stock,NASDAQ,4.78,914940,191430,-61.03,5.65,6538484,False,False,down
-MGYR,"Magyar Bancorp, Inc. - Common Stock",NASDAQ,4.71,52450,11135,-5.34,21.29,1133685,False,False,down
-TVGN,Tevogen Inc. - Common Stock,NASDAQ,4.69,54080,11535,-77.12,1.405,151127,False,False,down
-DAIC,"CID HoldCo, Inc. - Common Stock",NASDAQ,4.66,1871965,401845,-52.2,0.391,978362,False,False,down
-EUDA,Euda Health Holdings Limited - Class A Ordinary Shares,NASDAQ,4.62,204025,44135,-84.62,2.31,905972,False,False,down
-EPRX,Eupraxia Pharmaceuticals Inc. - Common Stock,NASDAQ,4.54,3095945,682610,-55.56,2.76,9535297,False,False,down
-MYSZ,"My Size, Inc. - Common Stock",NASDAQ,4.49,115204,25685,-1.0,1.77,227618,False,False,down
-SUGP,SU Group Holdings Limited - Class A Ordinary Shares,NASDAQ,4.46,177740,39855,-26.27,0.87,145089,False,False,down
-MDBH,"MDB Capital Holdings, LLC - Class A common",NASDAQ,4.45,16635,3735,-23.29,1.12,18438,False,False,down
-INHD,Inno Holdings Inc. - Common Stock,NASDAQ,4.39,1654155,377225,-34.78,1.5,4493955,False,False,down
-AIDX,"20/20 Biolabs, Inc. - Common Stock",NASDAQ,4.39,1023000,232770,-5.26,0.18,182898,False,False,down
-PLBY,"Playboy, Inc. - Common Stock",NASDAQ,4.34,4674090,1075745,-46.12,0.695,4296312,False,False,down
-FOCL,"EDAP TMS S.A. - American Depositary Shares, each representing One Ordinary Share",NASDAQ,4.33,315255,72750,-19.35,2.5,862376,False,False,down
-FLD,"Fold Holdings, Inc. - Class A Common Stock",NASDAQ,4.32,372530,86325,-12.28,0.2,103579,False,False,down
-LXEH,"Lixiang Education Holding Co., Ltd. - American Depositary Shares",NASDAQ,4.28,25125,5865,-19.29,1.13,33079,False,False,down
-IMTE,Integrated Media Technology Limited - Ordinary Shares,NASDAQ,4.24,202850,47880,-15.71,0.295,71649,False,False,down
-HUBC,Hub Cyber Security Ltd. - Ordinary Shares,NASDAQ,4.2,9938770,2368358,-89.58,0.124,3450752,False,False,down
-YDKG,Yueda Digital Holding - Class A Ordinary Share,NASDAQ,4.18,492245,117790,-31.33,0.57,317625,False,False,down
-NYC,American Strategic Investment Co. Class A Common Stock,NYSE,4.17,9725,2330,-6.63,4.79,46541,False,False,down
-RGT,"Royce Global Trust, Inc. Common Stock",NYSE,4.12,63482,15390,-20.61,11.48,910854,False,False,down
-CRAC,Crown Reserve Acquisition Corp. I - Class A Ordinary Shares,NASDAQ,4.1,96075,23455,0.49,10.35,997657,True,False,flat_up
-SSEA,Starry Sea Acquisition Corp - Ordinary Shares,NASDAQ,4.07,895,220,-0.24,10.51,9428,True,False,down
-GROW,"U.S. Global Investors, Inc. - Class A Common Stock",NASDAQ,4.06,66160,16300,-15.56,2.17,151972,False,False,down
-HYNE,"Hoyne Bancorp, Inc. - Common Stock",NASDAQ,4.05,80305,19825,-4.52,17.94,1377029,False,False,down
-FMND,Formind Group Inc. - Class A Ordinary Shares,NASDAQ,4.03,3906,970,-57.61,5.85,31439,False,False,down
-ALF,Centurion Acquisition Corp. - Class A Ordinary Shares,NASDAQ,4.01,1625,405,-0.14,10.905,17634,True,False,down
-MGIH,Millennium Group International Holdings Limited - Ordinary Shares,NASDAQ,4.0,35420,8845,-2.4,1.22,41339,False,False,down
-DNMX,Dynamix Corporation III - Class A Ordinary Shares,NASDAQ,3.93,26935,6845,0.69,10.2,274532,False,False,flat_up
-IHT,InnSuites Hospitality Trust Shares of Beneficial Interest,NYSE American,3.89,75340,19375,-12.75,0.89,75607,False,False,down
-GF,"New Germany Fund, Inc. (The) Common Stock",NYSE,3.87,71768,18545,0.0,9.76,699107,False,False,flat_up
-TCI,"Transcontinental Realty Investors, Inc. Common Stock",NYSE,3.86,25190,6525,-5.46,44.51,1145398,False,False,down
-TOON,"Kartoon Studios, Inc. Common Stock",NYSE American,3.84,712040,185410,-4.49,0.425,338999,False,False,down
-ATHR,"Aether Holdings, Inc. - Common Stock",NASDAQ,3.79,41110,10850,-37.82,1.2,51420,False,False,down
-SBFG,"SB Financial Group, Inc. - Common Stock",NASDAQ,3.76,68006,18100,-3.18,27.1,1776719,False,False,down
-ZOOZ,ZOOZ Strategy Ltd. - Ordinary Shares,NASDAQ,3.74,51100,13665,0.64,4.74,219194,False,False,flat_up
-RWAYM,Runway Growth Finance Corp. - 7.75% Notes Due 2031,NASDAQ,3.73,8802,2360,1.53,25.1499,223522,False,False,flat_up
-LSBK,"Lake Shore Bancorp, Inc. - Common Stock",NASDAQ,3.72,72020,19360,0.64,18.8,1325261,False,False,flat_up
-TLYS,"Tilly's, Inc. Common Stock",NYSE,3.69,463955,125710,-38.15,2.61,1425008,False,False,down
-GOVX,"GeoVax Labs, Inc. - Common Stock",NASDAQ,3.69,1584660,429244,0.5,2.0,10424342,False,False,flat_up
-GROV,"Grove Collaborative Holdings, Inc. Class A Common Stock",NYSE,3.68,255705,69470,-48.4,0.418,139108,False,False,down
-CRGO,Freightos Limited - Ordinary shares,NASDAQ,3.68,338140,91930,-31.4,0.555,204441,False,False,down
-AGCC,Agencia Comercial Spirits Ltd - Class A Ordinary Share,NASDAQ,3.68,166590,45245,-25.75,9.3,1656225,False,False,down
-ALPS,ALPS Group Inc - Ordinary Share,NASDAQ,3.66,101190,27641,-3.36,1.15,75198,False,False,down
-OFAL,OFA Group - Class A Ordinary Shares,NASDAQ,3.63,700560,193254,-33.19,1.53,1539536,False,False,down
-CHAI,"Core AI Holdings, Inc. - Common Shares",NASDAQ,3.62,90239,24899,-55.41,1.4,157257,False,False,down
-RML,Resolution Minerals Ltd - American Depositary Shares,NASDAQ,3.6,14250,3960,-12.69,3.44,44373,False,False,down
-BEEP,Mobile Infrastructure Corporation - Common Stock,NASDAQ,3.58,53565,14975,-18.02,1.82,96841,False,False,down
-DLTH,Duluth Holdings Inc. - Class B Common Stock,NASDAQ,3.57,190000,53170,-30.67,2.78,592945,False,False,down
-RAND,Rand Capital Corporation - Closed End Fund,NASDAQ,3.55,3320,935,-9.54,8.25,29333,False,False,down
-CFND,C1 Fund Inc. Common Stock,NYSE,3.54,113215,31980,-13.09,1.66,186330,False,False,down
-NTIC,Northern Technologies International Corporation - Common Stock,NASDAQ,3.52,11610,3295,-9.97,6.77,83249,False,False,down
-CABA,"Cabaletta Bio, Inc. - Common Stock",NASDAQ,3.49,16140925,4621550,-65.59,0.363,7032624,False,False,down
-KG,"Kestrel Group, Ltd. - Common Stock",NASDAQ,3.47,40550,11670,-14.57,2.99,120377,False,False,down
-WCCB,West Coast Community Bancorp - Common Stock,NASDAQ,3.46,342985,99030,-10.07,55.01,19725775,False,False,down
-HIND,"Vyome Holdings, Inc. - Common Stock",NASDAQ,3.46,41980,12125,-0.66,1.5,53493,False,False,down
-NCRA,"Nocera, Inc. - common stock",NASDAQ,3.45,30420,8830,-3.55,1.36,44548,False,False,down
-ZKP,Lafayette Digital Acquisition Corp. I - Class A Ordinary Shares,NASDAQ,3.43,119535,34870,1.29,10.2,1208668,True,False,flat_up
-HOFT,Hooker Furnishings Corporation - Common Stock,NASDAQ,3.41,140345,41125,-13.22,12.54,1798243,False,False,down
-NOEM,CO2 Energy Transition Corp. - Common Stock,NASDAQ,3.41,3120,915,0.0,10.59,33045,False,False,flat_up
-TPCS,TechPrecision Corporation - Common stock,NASDAQ,3.39,64285,18960,-14.86,4.24,286550,False,False,down
-SLTE,"Slate Medicines, Inc. - Common Stock",NASDAQ,3.38,141291,41756,-90.98,10.04,7747266,False,False,down
-SAAQ,Space Asset Acquisition Corp. - Class A Ordinary Shares,NASDAQ,3.37,197970,58700,0.4,10.09,1992665,True,False,flat_up
-APVO,Aptevo Therapeutics Inc. - Common Stock,NASDAQ,3.36,441935,131600,-39.24,0.271,152060,False,False,down
-IBIO,"iBio, Inc. - Common Stock",NASDAQ,3.36,1510745,449805,-36.47,0.54,1182704,False,False,down
-NEWTO,"NewtekOne, Inc. - 8.50% Fixed Rate Senior Notes due 2031",NASDAQ,3.36,1443,430,-0.55,25.21,38005,False,False,down
-SOWG,Sow Good Inc. - Common Stock,NASDAQ,3.35,34600,10315,-49.03,1.05,62034,False,False,down
-HWBK,"Hawthorn Bancshares, Inc. - Common Stock",NASDAQ,3.35,62305,18590,-2.45,38.23,2421763,False,False,down
-VEEA,Veea Inc. - Common Stock,NASDAQ,3.25,1229040,377685,-36.18,2.84,7668678,False,False,down
-ACRV,"Acrivon Therapeutics, Inc. - Common Stock",NASDAQ,3.24,754350,232545,-76.35,0.369,548043,False,False,down
-AMUB,"ETRACS Alerian MLP Index ETN Series B due July 18, 2042",NYSE Arca,3.24,1866,575,-0.11,20.7767,38169,False,False,down
-ZEO,Zeo Energy Corporation - Class A Common Stock,NASDAQ,3.22,2300180,715000,-6.01,0.219,615220,False,False,down
-PULM,"Pulmatrix, Inc. - Common Stock",NASDAQ,3.21,99040,30890,0.0,1.34,133165,False,False,flat_up
-TOP,TOP Financial Group Limited - Class A Ordinary Shares,NASDAQ,3.19,799125,250470,-20.75,13.52,13554548,False,True,down
-NCNA,NuCana plc - American Depositary Shares,NASDAQ,3.18,77945,24515,-31.81,0.568,63522,False,False,down
-LSE,"Leishen Energy Holding Co., Ltd. - Class A Ordinary Shares",NASDAQ,3.18,6880,2165,-3.32,4.37,35745,False,False,down
-OPAL,OPAL Fuels Inc. - Class A Common Stock,NASDAQ,3.17,600775,189605,-38.49,0.775,489300,False,False,down
-EEIQ,EpicQuest Education Group International Limited - Common Stock,NASDAQ,3.17,15085,4765,-22.73,2.72,44758,False,False,down
-KITT,"Nauticus Robotics, Inc. - Common stock",NASDAQ,3.14,223515,71130,-17.89,0.73,162444,False,False,down
-BRNX,BrenX Ltd. - Ordinary Shares,NASDAQ,3.13,2038291,651596,-39.24,0.7,1507127,False,False,down
-MIN,Aberdeen Intermediate Income Fund Common Shares of Beneficial Interest,NYSE,3.13,85791,27420,0.58,13.88,1180349,False,False,flat_up
-ALLR,"Allarity Therapeutics, Inc. - Common stock",NASDAQ,3.12,472015,151340,-72.02,0.244,203459,False,False,down
-NIM,Nuveen Select Maturities Municipal Fund Common Stock,NYSE,3.12,117318,37570,0.23,8.77,1015915,False,False,flat_up
-ZDAI,"DirectBooking Technology Co., Ltd. - Class A Ordinary Shares",NASDAQ,3.11,14200,4560,2.11,1.45,19123,False,False,flat_up
-PYPD,PolyPid Ltd. - Ordinary Shares,NASDAQ,3.07,664245,216265,-42.38,3.78,3177446,False,False,down
-CUVL,Clinuvel Pharmaceuticals Limited - American Depositary Shares,NASDAQ,3.07,18910,6150,-29.01,3.45,85571,False,False,down
-CVR,Chicago Rivet & Machine Co. Common Stock,NYSE American,3.06,8715,2845,-1.28,8.49,72210,False,False,down
-KLRS,"Kalaris Therapeutics, Inc.  - Common Stock",NASDAQ,3.05,258505,84675,-27.08,0.999,292325,False,False,down
-AGM.A,Federal Agricultural Mortgage Corporation Common Stock,NYSE,3.05,1115,365,-5.27,119.82,133641,False,False,down
-SLBT,SL Science Holding Limited - Ordinary Shares,NASDAQ,3.02,150905,49970,-51.52,0.32,63328,False,False,down
-MGRE,"Affiliated Managers Group, Inc. 6.750% Junior Subordinated Notes due 2064",NYSE,3.02,129789,43045,0.0,19.86,2576119,False,False,flat_up
-OACC,Oaktree Acquisition Corp. III Life Sciences - Class A Ordinary Share,NASDAQ,3.02,3440,1140,0.09,10.73,36928,True,False,flat_up
-ADAG,"Adagene Inc. - ADS, each representing 1.25 ordinary shares",NASDAQ,3.0,1140465,379820,-26.92,1.33,1676529,False,False,down
+YSXT,"YSX Tech. Co., Ltd  - Class A Ordinary Shares",NASDAQ,2226.55,8605620,3865,-36.33,0.764,22342605,False,False,down
+YAAS,Youxin Technology Ltd - Class A Ordinary shares,NASDAQ,2028.87,3885581,1915,-21.67,3.29,11636282,False,False,down
+JEM,707 Cayman Holdings Limited - Class A Ordinary Shares,NASDAQ,1028.49,13087495,12725,-80.77,0.45,109899693,False,False,down
+VGAS,"Verde Clean Fuels, Inc. - Class A Common Stock",NASDAQ,972.61,7236240,7440,-5.88,0.88,19268548,False,False,down
+ZCMD,Zhongchao Inc. - Class A Ordinary Shares,NASDAQ,491.69,743787,1513,-97.77,1.45,2990068,False,False,down
+XTLB,XTL Biopharmaceuticals Ltd. - American Depositary Shares,NASDAQ,365.19,2433965,6665,2.92,1.41,4594085,False,False,flat_up
+FBLG,"FibroBiologics, Inc. - Common Stock",NASDAQ,345.96,19883880,57475,-94.33,0.04,1167602,False,False,down
+NIVF,NewGen Global Limited - Class A Ordinary Shares,NASDAQ,303.14,51753712,170724,-99.48,0.014,2934878,False,False,down
+EVRL,Everli Global Holdings - Class A Common Stock,NASDAQ,302.42,15586770,51540,-97.16,0.378,15511526,False,False,down
+TOPP,Toppoint Holdings Inc. Common Stock,NYSE American,279.72,18067650,64593,-27.78,0.39,12108247,False,False,down
+UK,Ucommune International Ltd  - Class A Ordinary Shares,NASDAQ,268.78,3468565,12905,-79.45,0.226,2114038,False,False,down
+SXTC,"China SXT Pharmaceuticals, Inc. - Class A Ordinary Shares",NASDAQ,240.69,907988,3772,-98.93,0.709,6126581,False,False,down
+XHG,XChange TEC.INC - American Depositary Shares,NASDAQ,228.81,6425040,28080,-93.87,0.204,21566771,False,False,down
+CGTL,Creative Global Technology Holdings Limited - Class A Ordinary Shares,NASDAQ,224.42,1305000,5815,-11.36,1.95,2633949,False,False,down
+IMCC,IM Cannabis Corp. - Common Shares,NASDAQ,217.12,14227010,65525,-75.2,0.372,7085841,False,False,down
+AMOD,"Alpha Modus Holdings, Inc. - Class A Common Stock",NASDAQ,189.77,109929910,579265,-86.0,0.09,10731204,False,False,down
+HCAI,"Huachen AI Parking Management Technology Holding Co., Ltd. - Class A Ordinary Shares",NASDAQ,169.35,5246540,30980,-97.05,0.069,9799270,False,False,down
+RNAQ,Rainier Acquisition Corporation - Class A Ordinary Shares,NASDAQ,156.44,43020,275,0.5,10.07,431999,True,False,flat_up
+NXL,"Nexalin Technology, Inc. - Common Stock",NASDAQ,152.21,3538895,23250,-39.71,0.832,5026791,False,False,down
+OLOX,Olenox Industries Inc. - Common Stock,NASDAQ,145.86,59189255,405790,-74.73,0.139,14176288,False,False,down
+MYSE,"Myseum.AI, Inc. - Common Stock",NASDAQ,143.89,4016625,27915,-17.08,0.675,5216530,False,False,down
+PDC,Perpetuals.com Ltd - American Depositary Shares,NASDAQ,143.17,11296345,78900,-64.77,0.458,8653818,False,False,down
+EJH,E-Home Household Service Holdings Limited - Ordinary shares,NASDAQ,143.07,1351270,9445,-85.46,0.161,459613,False,False,down
+DCX,Digital Currency X Technology Inc. - Class A Ordinary Shares,NASDAQ,129.07,1944499,15066,-79.07,0.565,5651074,False,False,down
+OXBR,Oxbridge Re Holdings Limited - Ordinary Shares,NASDAQ,125.03,2251740,18010,-9.33,0.554,1735657,False,False,down
+TRNR,Interactive Strength Inc. - Common Stock,NASDAQ,122.66,309177,2521,-89.47,1.48,1326948,False,False,down
+MIRA,"MIRA Pharmaceuticals, Inc. - Common Stock",NASDAQ,117.74,24278295,206195,-67.35,0.095,3386387,False,False,down
+BOXL,Boxlight Corporation - Class A Common Stock,NASDAQ,116.73,6847010,58655,-82.13,0.151,2190560,False,False,down
+MBIO,"Mustang Bio, Inc. - Common Stock",NASDAQ,101.95,3815850,37430,-38.98,0.216,904706,False,False,down
+UYSC,UY Scuti Acquisition Corp. - Ordinary Shares,NASDAQ,101.62,6605,65,0.0,11.04,73129,True,False,flat_up
+NRSN,NeuroSense Therapeutics Ltd. - Ordinary Shares,NASDAQ,99.67,4441805,44565,-42.11,0.741,7678673,False,False,down
+LCCC,Lakeshore Acquisition III Corp. - Ordinary Shares,NASDAQ,99.0,495,5,2.75,10.84,5334,False,False,flat_up
+FOFO,"Hang Feng Technology Innovation Co., Ltd. - Class A Ordinary Shares",NASDAQ,98.49,1132105,11495,-86.33,0.205,1247797,False,False,down
+TPST,"Tempest Therapeutics, Inc. - Common Stock",NASDAQ,91.84,20702600,225420,-14.98,0.244,9264544,False,False,down
+KAPA,"Kairos Pharma, Ltd. Common Stock",NYSE American,81.85,485880,5936,-63.3,1.6,1355019,False,False,down
+MOBX,"Mobix Labs, Inc. - Class A Common Stock",NASDAQ,81.24,11582630,142579,-4.09,1.64,20448090,False,False,down
+MYND,"Mynd.ai, Inc. American Depositary Shares, each representing seventy-five (75) Class A Ordinary Shares",NYSE American,79.1,7507671,94917,-16.79,1.27,11783483,False,False,down
+TVGN,Tevogen Inc. - Common Stock,NASDAQ,77.62,667545,8600,-71.53,1.68,1180071,False,False,down
+PPBT,Purple Biotech Ltd. - American Depositary Shares,NASDAQ,72.82,2271475,31195,-63.8,0.552,2422502,False,False,down
+TWG,Top Wealth Group Holding Limited - Class A Ordinary Shares,NASDAQ,68.77,7885930,114670,-12.36,1.56,22490837,False,False,down
+LOOP,"Loop Industries, Inc. - Common Stock",NASDAQ,67.0,31785310,474430,-38.75,0.147,5601523,False,False,down
+RETO,"ReTo Eco-Solutions, Inc. - Class A Shares",NASDAQ,66.87,613658,9178,-96.69,6.66,51081095,False,False,down
+SVAQ,Silicon Valley Acquisition Corp. - Class A Ordinary Shares,NASDAQ,65.44,1007390,15395,-34.09,6.71,10463959,True,False,down
+GVH,Globavend Holdings Limited - Ord Shares,NASDAQ,58.79,1987855,33810,-19.47,0.67,2075138,False,False,down
+ZYN,PTL LTD - Class A Ordinary Shares,NASDAQ,52.14,12455865,238905,-77.2,2.36,6296481,False,False,down
+JTAI,Jet.AI Inc. - Common Stock,NASDAQ,46.56,3054045,65590,-56.43,0.254,1357994,False,False,down
+OLB,"The OLB Group, Inc. - Common Stock",NASDAQ,41.86,1095170,26162,-5.39,2.72,5777892,False,False,down
+BIAF,"bioAffinity Technologies, Inc. - Common Stock",NASDAQ,41.13,3536805,85990,-2.42,1.61,9040752,False,False,down
+AASE,Agassi Sports Entertainment Corp. - Common stock,NASDAQ,39.82,79450,1995,-12.08,4.22,324777,False,False,down
+SDOT,Sadot Group Inc. - Common Stock,NASDAQ,38.71,2392220,61805,-62.88,1.21,4576959,False,False,down
+OPTT,"Ocean Power Technologies, Inc. Common Stock",NYSE American,35.74,12772449,357361,-87.6,0.23,3363799,False,False,down
+CWD,CaliberCos Inc. - Class A Common Stock,NASDAQ,35.14,3847870,109490,-24.85,0.254,1054934,False,False,down
+WNW,Meiwu Technology Company Limited - Ordinary Shares,NASDAQ,34.49,779395,22595,-59.88,0.66,873794,False,False,down
+OBAI,"Our Bond, Inc. - Common Stock",NASDAQ,32.45,3355225,103400,-86.55,0.16,711981,False,False,down
+BGL,Blue Gold Limited - Class A ordinary shares,NASDAQ,31.16,1727346,55435,-81.01,0.281,4199244,False,False,down
+PAAI,"Paradium.AI, Inc. Common Stock",NYSE American,29.5,6995480,237100,0.0,0.36,4860834,False,False,flat_up
+FFAI,Faraday Future Intelligent Electric Inc. - Class A Common Stock,NASDAQ,28.89,79585195,2755160,-31.07,0.071,9587016,False,False,down
+BFRG,"Bullfrog AI Holdings, Inc. - Common Stock",NASDAQ,28.87,480212,16635,-44.38,1.98,1513030,False,False,down
+AMBR,Amber International Holding Limited - American Depositary Shares,NASDAQ,28.43,2389395,84055,-20.02,0.667,3309126,False,False,down
+PTIV,Pineapple Financial Inc. Common Stock,NYSE American,27.78,1597450,57510,-39.0,0.33,439878,False,False,down
+UFG,Uni-Fuels Holdings Limited - Class A Ordinary Shares,NASDAQ,27.41,2148535,78378,-48.57,1.08,5097551,False,False,down
+YXT,YXT.COM GROUP HOLDING LIMITED - American Depository Shares,NASDAQ,25.89,574885,22205,2.0,1.02,720244,False,False,flat_up
+FCHL,Fitness Champs Holdings Limited - Ordinary Shares,NASDAQ,24.25,1537310,63402,-79.94,0.682,2603712,False,False,down
+GIXI,Gix Internet Ltd. - Ordinary Shares,NASDAQ,24.19,970395,40120,-1.97,2.98,3784316,False,False,down
+FLD,"Fold Holdings, Inc. - Class A Common Stock",NASDAQ,24.16,5473740,226520,-44.01,0.173,967266,False,False,down
+SCNX,"Scienture Holdings, Inc. - Common Stock",NASDAQ,22.42,611535,27275,-38.54,1.4,1003802,False,False,down
+DWTX,"Dogwood Therapeutics, Inc.  - Common Stock",NASDAQ,21.9,3171175,144810,-55.56,0.46,2196602,False,False,down
+HDL,SUPER HI INTERNATIONAL HOLDING LTD. - American Depositary Shares,NASDAQ,21.67,975,45,-5.18,10.146,9909,False,False,down
+TRUG,"TruGolf Holdings, Inc. - Class A Common Stock",NASDAQ,21.33,6682275,313225,-53.38,0.655,8501192,False,False,down
+QSEA,Quartzsea Acquisition Corporation - Ordinary Shares,NASDAQ,21.08,35631,1690,0.0,10.79,384814,True,False,flat_up
+ICCM,IceCure Medical Ltd. - Ordinary Shares,NASDAQ,20.07,5234535,260770,-16.6,0.668,5640934,False,False,down
+SRTM,Stratum Holdings Corp. - Common Stock,NASDAQ,19.98,23693275,1186139,-91.27,0.066,3448421,False,False,down
+CODX,"Co-Diagnostics, Inc. - Common Stock",NASDAQ,19.86,4606287,231931,-81.26,0.609,5905162,False,False,down
+WFF,WF Holding Limited - Ordinary Shares,NASDAQ,19.75,8511698,430894,-94.38,0.601,16535477,False,False,down
+TAOP,Taoping Inc. - Ordinary Shares,NASDAQ,19.64,1902755,96895,-9.52,0.19,363208,False,False,down
+HDRN,"Hadron Energy, Inc. - Common Stock",NASDAQ,17.94,2485855,138600,-47.9,0.211,742698,False,False,down
+GVAI,Goodvision AI Holding Limited - Class A Ordinary shares,NASDAQ,17.16,152060,8860,-43.57,4.65,941246,False,False,down
+CSTE,Caesarstone Ltd. - Ordinary Shares,NASDAQ,16.18,1748560,108055,-88.64,0.1,434006,False,False,down
+PASW,"Ping An Biomedical Co., Ltd. - Class A Ordinary Shares",NASDAQ,16.09,1454285,90360,-2.65,1.1,1730031,False,False,down
+IMUX,"Immunic, Inc.  - Common Stock",NASDAQ,15.99,3731445,233410,-87.75,0.856,5672800,False,False,down
+YCBD,"cbdMD, Inc. Common Stock",NYSE American,14.68,2656785,181035,-27.22,0.262,969708,False,False,down
+VBIO,"Valion Bio, Inc. - Common stock",NASDAQ,14.11,3800835,269379,-24.64,1.45,6524819,False,False,down
+SORN,Soren Acquisition Corp. - Class A Ordinary Shares,NASDAQ,14.09,223437,15860,0.6,10.1401,2283109,True,False,flat_up
+AVZO,"Avenzo Therapeutics, Inc. - Common Stock",NASDAQ,13.88,543250,39125,-55.14,6.94,3414071,False,False,down
+TLWR,Talawar Tx Inc. - Common stock,NASDAQ,13.79,47287,3430,-8.96,9.55,480703,False,False,down
+RKTO,Rocket One Inc. - Common Stock,NASDAQ,13.66,4005130,293110,-23.57,0.227,1179797,False,False,down
+EQS,"Equus Total Return, Inc. Common Stock",NYSE,13.55,109045,8050,-17.86,0.46,56776,False,False,down
+FFTT,Masonglory Limited - Class A Ordinary Shares,NASDAQ,13.43,1538595,114550,-89.82,0.282,3985361,False,False,down
+JYD,Jayud Global Logistics Limited - Class A Ordinary Shares,NASDAQ,12.64,2137640,169055,-80.19,0.208,978755,False,False,down
+VESI,"Vesicor Therapeutics Holdings, Inc. - Class A Ordinary Shares",NASDAQ,12.5,3416345,273210,-71.89,0.52,3376859,False,False,down
+KIDZ,KIDZ AI Inc. - Class B Common Stock,NASDAQ,12.47,908685,72855,-53.9,0.455,781263,False,False,down
+ICU,SeaStar Medical Holding Corporation - Common Stock,NASDAQ,12.31,3850800,312760,-38.82,0.572,2444539,False,False,down
+HIT,"Health In Tech, Inc. - Class A Common Stock",NASDAQ,12.26,1104200,90055,-5.48,0.362,279858,False,False,down
+ENRD,Einride AB - American Depositary Shares,NASDAQ,12.1,980935,81090,-81.41,0.29,454724,False,False,down
+INUV,"Inuvo, Inc.",NYSE American,11.9,1608795,135145,-28.57,0.2,336126,False,False,down
+ISPC,iSpecimen Inc. - Common Stock,NASDAQ,11.6,550229,47428,-47.73,1.43,1537393,False,False,down
+CDT,CDT Equity Inc. - Common Stock,NASDAQ,11.5,417305,36298,-92.66,1.35,1459661,False,False,down
+FUSE,Fusemachines Inc. - Common stock,NASDAQ,11.35,853130,75175,-42.86,0.16,142100,False,False,down
+LICN,Lichen International Limited - Class A Ordinary Shares,NASDAQ,11.31,5948500,525747,-3.1,1.25,10049439,False,False,down
+QNME,"Quanome Technologies, Inc. - Common Stock",NASDAQ,11.15,260196,23346,-75.85,2.91,1651888,False,False,down
+JZ,Jianzhi Education Technology Group Company Limited - American Depositary Shares,NASDAQ,11.06,1779995,160910,-2.8,1.39,2516487,False,False,down
+MWYN,"Marwynn Holdings, Inc. - Common stock",NASDAQ,10.97,3027655,275905,-49.24,0.604,1974924,False,False,down
+GDEV,GDEV Inc. - Ordinary Shares,NASDAQ,10.82,27910,2580,-16.82,6.28,206606,False,False,down
+WLYB,"John Wiley & Sons, Inc. Common Stock",NYSE,10.49,1924,183,-11.14,45.46,91778,False,False,down
+ITP,"IT Tech Packaging, Inc. Common Stock",NYSE American,10.48,35125,3352,0.42,2.41,104057,False,False,flat_up
+MXE,"Mexico Equity and Income Fund, Inc. (The) Common Stock",NYSE,10.35,24540,2370,-13.95,10.73,301023,False,False,down
+CHAR,Charlton Aria Acquisition Corporation - Class A Ordinary Shares,NASDAQ,10.24,24930,2435,0.32,11.03,275583,True,False,flat_up
+MTEN,Mingteng International Corporation Inc. - Class A Ordinary Shares,NASDAQ,10.09,335731,33284,-22.96,0.963,366473,False,False,down
+ATLQ,JAB Acquisition Corp I - Class A Ordinary Shares,NASDAQ,10.04,156400,15580,0.5,10.08,1575693,True,False,flat_up
+WTF,Waton Financial Limited - Ordinary Shares,NASDAQ,10.0,176765,17680,-69.73,0.56,131244,False,False,down
+LOBO,LOBO TECHNOLOGIES LTD. - Class A Ordinary Shares,NASDAQ,9.97,175525,17598,-60.31,1.02,193558,False,False,down
+QCLS,"Q/C Technologies, Inc. - Common Stock",NASDAQ,9.81,3981830,405925,-6.83,0.259,1696141,False,False,down
+AIXI,XIAO-I Corporation - American Depositary Shares,NASDAQ,9.73,2803220,287985,-1.24,1.59,6508439,False,False,down
+HVT.A,"Haverty Furniture Companies, Inc. Common Stock",NYSE,9.5,1710,180,-0.53,26.22,44766,False,False,down
+GDHG,Golden Heaven Group Holdings Ltd.  - Class A Ordinary Shares,NASDAQ,9.49,1618730,170634,-88.65,1.09,3306174,False,False,down
+DETX,"Liberty Defense Holdings, Ltd. - Common Shares",NASDAQ,9.48,192155,20270,-68.82,0.29,82530,False,False,down
+RZAI,Roze AI Inc. - Common Shares,NASDAQ,9.35,2833975,303215,-66.67,0.56,2210277,False,False,down
+AMSS,AMASS Brands Inc. - Common Stock,NASDAQ,9.22,1052175,114105,-45.45,0.12,173896,False,False,down
+SCII,SC II Acquisition Corp. - Class A ordinary share,NASDAQ,9.22,162951,17675,0.29,10.29,1676051,True,False,flat_up
+GELS,Gelteq Limited - Ordinary Shares,NASDAQ,9.1,680205,74710,-18.15,0.221,214825,False,False,down
+CAQ,Cambridge Acquisition Corp. - Class A Ordinary Shares,NASDAQ,9.06,101290,11180,1.59,10.2,1020269,True,False,flat_up
+DMAA,Drugs Made In America Acquisition Corp. - Ordinary Shares,NASDAQ,8.89,73760,8295,0.18,10.92,805066,True,False,flat_up
+CLIK,Click Holdings Limited - Ordinary Share,NASDAQ,8.74,956670,109420,-31.04,0.462,584702,False,False,down
+INTZ,Intrusion Inc. - Common Stock,NASDAQ,8.73,2019295,231310,-44.44,0.15,375793,False,False,down
+TROO,"TROOPS, Inc.  - Ordinary Shares",NASDAQ,8.68,4582015,527965,-53.59,0.71,4947591,False,False,down
+MNDR,Mobile-health Network Solutions - Class A Ordinary Shares,NASDAQ,8.56,4527450,528760,-20.97,0.75,4645141,False,False,down
+LPAA,Launch One Acquisition Corp. - Class A Ordinary Shares,NASDAQ,8.45,930,110,-1.7,10.98,10209,True,False,down
+SVIV,Spring Valley Acquisition Corp. IV - Class A Ordinary Shares,NASDAQ,8.38,123734,14770,0.3,10.08,1243513,True,False,flat_up
+VWAV,"VisionWave Holdings, Inc. - Common Stock",NASDAQ,8.34,508506,60980,-96.65,1.22,1541126,False,False,down
+JL,J-Long Group Limited - Class A Ordinary Shares,NASDAQ,8.24,10795,1310,-36.26,2.32,39145,False,False,down
+IEAG,Infinite Eagle Acquisition Corp. - Class A Ordinary Shares,NASDAQ,8.18,63145,7715,-0.2,10.11,636709,True,False,down
+DNMX,Dynamix Corporation III - Class A Ordinary Shares,NASDAQ,8.18,32465,3970,0.74,10.215,331094,False,False,flat_up
+SMJF,SMJ International Holdings Inc. Class A Ordinary Shares,NYSE American,8.17,681715,83430,-57.0,0.473,414655,False,False,down
+VHUB,"VenHub Global, Inc. - Common Stock",NASDAQ,8.05,1339985,166450,-36.84,0.12,200519,False,False,down
+RNAZ,"TransCode Therapeutics, Inc. - Common Stock",NASDAQ,8.04,198055,24640,-24.22,0.879,224252,False,False,down
+MTAK,Market Technology Acquisition Corp - Class A Ordinary Shares,NASDAQ,7.84,17567,2240,0.61,9.93,174253,True,False,flat_up
+UONEK,"Urban One, Inc.  - Class D Common Stock",NASDAQ,7.83,129880,16585,-55.33,0.88,109604,False,False,down
+AURE,Aurelion Inc.  - Class A Ordinary Shares,NASDAQ,7.83,1150410,146960,-11.54,0.889,690531,False,False,down
+GGR,Gogoro Inc. - Ordinary Shares,NASDAQ,7.8,69380,8900,-20.5,1.59,105564,False,False,down
+CXII,Churchill Capital Corp XII - Class A Ordinary Shares,NASDAQ,7.09,40425,5700,0.78,10.4,416468,False,False,flat_up
+KALA,"KALA BIO, Inc. - Common Stock",NASDAQ,7.05,69955,9929,-40.11,1.62,132306,False,False,down
+EMIS,Emmis Acquisition Corp. - Class A Ordinary Share,NASDAQ,6.99,51865,7425,0.43,10.4,537583,True,False,flat_up
+AUUD,Auddia Inc. - Common Stock,NASDAQ,6.91,3885055,562591,-66.14,0.825,7081004,False,False,down
+OFSSO,OFS Capital Corporation - 7.50% Notes due 2028,NASDAQ,6.71,1645,245,-1.2,25.6,42729,False,False,down
+AQMS,"Aqua Metals, Inc. - Common Stock",NASDAQ,6.69,271030,40535,-30.92,0.449,178537,False,False,down
+AHMA,Ambitions Enterprise Management Co. L.L.C - Class A Ordinary Shares,NASDAQ,6.62,210185,31770,-27.89,0.631,193300,False,False,down
+GSUN,Golden Sun Technology Group Limited - Class A Ordinary Shares,NASDAQ,6.55,2447540,373420,-6.5,0.115,362112,False,False,down
+AGRZ,Agroz Inc. - Class A Ordinary Shares,NASDAQ,6.52,146320,22425,-38.21,1.14,171785,False,False,down
+HAIN,"The Hain Celestial Group, Inc. - Common Stock",NASDAQ,6.49,13725240,2115380,-30.0,0.07,1476501,False,False,down
+GENK,"GEN Restaurant Group, Inc. - Class A Common Stock",NASDAQ,6.49,1052560,162290,-22.22,0.63,746817,False,False,down
+IVA,Inventiva S.A. - American Depository Shares,NASDAQ,6.43,15776980,2451910,-80.54,0.611,17327366,False,False,down
+DUO,Fangdd Network Group Ltd. - Class A Ordinary Shares,NASDAQ,6.42,194965,30345,-7.08,0.446,101850,False,False,down
+EUDA,Euda Health Holdings Limited - Class A Ordinary Shares,NASDAQ,6.31,325795,51670,-64.07,5.735,1411764,False,False,down
+OIM,OneIM Acquisition Corp. - Class A Ordinary Shares,NASDAQ,6.25,89108,14250,0.2,10.13,905421,True,False,flat_up
+MOLN,Molecular Partners AG - American Depositary Shares,NASDAQ,6.19,9810,1585,-9.9,2.275,24848,False,False,down
+TRGS,TRG Latin America Acquisitions Corp. - Class A Ordinary Shares,NASDAQ,6.19,94465,15260,1.4,10.15,946709,False,False,flat_up
+DLHC,DLH Holdings Corp. - Common Stock,NASDAQ,6.14,61945,10085,-31.5,1.87,124595,False,False,down
+RADX,Radiopharm Theranostics Limited - American Depositary Shares,NASDAQ,6.14,296050,48195,-6.19,0.591,235749,False,False,down
+FIEE,"FiEE, Inc - Common Stock",NASDAQ,6.07,20710,3410,-8.82,2.48,54658,False,False,down
+ABTS,Abits Group Inc - Ordinary Shares,NASDAQ,6.02,1012416,168220,-80.85,0.733,1916466,False,False,down
+CAPN,Cayson Acquisition Corp - Ordinary Shares,NASDAQ,5.95,1190,200,-0.35,11.42,13569,True,False,down
+GMEX,GMEX ROBOTICS CORPORATION - Class A Ordinary Shares,NASDAQ,5.87,1016412,173238,-85.25,0.538,2420176,False,False,down
+AUC,ATIF Holdings Limited - Ordinary Shares,NASDAQ,5.73,269255,46985,-62.02,3.035,1437999,False,False,down
+NTHI,"NeOnc Technologies Holdings, Inc. - Common Stock",NASDAQ,5.67,1184425,208725,-1.9,3.09,2735138,False,False,down
+DJP,iPath Bloomberg Commodity Index Total Return ETN,NYSE Arca,5.57,190110,34120,-0.13,45.91,8658487,False,False,down
+AIFC,AI Financial Corporation - Common Stock,NASDAQ,5.55,123100,22187,-51.0,2.94,358235,False,False,down
+BCTX,BriaCell Therapeutics Corp. - Common Shares,NASDAQ,5.35,370670,69225,-38.24,1.89,902855,False,False,down
+LOVE,The Lovesac Company - Common Stock,NASDAQ,5.08,993730,195445,-56.56,5.76,6851546,False,False,down
+DFNS,T3 Defense Inc. - Common Stock,NASDAQ,5.07,4379415,864245,-48.76,0.62,4475652,False,False,down
+VEEA,Veea Inc. - Common Stock,NASDAQ,4.96,1232340,248675,-38.32,2.535,7661593,False,False,down
+CISO,"CISO Global, Inc. - Common Stock",NASDAQ,4.88,3183440,652970,-9.24,0.108,422890,False,False,down
+DAIC,"CID HoldCo, Inc. - Common Stock",NASDAQ,4.77,1874020,392505,-39.09,0.374,975811,False,False,down
+IHT,InnSuites Hospitality Trust Shares of Beneficial Interest,NYSE American,4.7,78470,16705,-18.0,0.82,78011,False,False,down
+TCI,"Transcontinental Realty Investors, Inc. Common Stock",NYSE,4.52,28490,6300,-2.13,44.05,1289274,False,False,down
+EPRX,Eupraxia Pharmaceuticals Inc. - Common Stock,NASDAQ,4.5,3154905,700615,-55.52,2.58,9510019,False,False,down
+SUGP,SU Group Holdings Limited - Class A Ordinary Shares,NASDAQ,4.45,175390,39425,-11.42,0.939,142295,False,False,down
+AIDX,"20/20 Biolabs, Inc. - Common Stock",NASDAQ,4.45,1042765,234525,-6.25,0.15,185904,False,False,down
+ALF,Centurion Acquisition Corp. - Class A Ordinary Shares,NASDAQ,4.45,1870,420,-0.09,10.9,20305,True,False,down
+RGT,"Royce Global Trust, Inc. Common Stock",NYSE,4.41,65029,14730,-18.29,11.57,927876,False,False,down
+CURR,Currenc Group Inc. - Ordinary Shares,NASDAQ,4.4,1420990,322815,-71.48,0.539,1921832,False,False,down
+HUBC,Hub Cyber Security Ltd. - Ordinary Shares,NASDAQ,4.38,10132040,2313776,-89.72,0.109,3429934,False,False,down
+HYNE,"Hoyne Bancorp, Inc. - Common Stock",NASDAQ,4.38,85350,19505,-4.19,17.6,1466257,False,False,down
+WCCB,West Coast Community Bancorp - Common Stock,NASDAQ,4.35,415705,95525,-9.63,55.07,23682356,False,False,down
+WSO.B,"Watsco, Inc. Class B Common Stock",NYSE,4.33,130,30,-6.55,277.0,38814,False,False,down
+RIME,"Algorhythm Holdings, Inc. - Common Stock",NASDAQ,4.31,3180130,737407,-78.0,0.11,852161,False,False,down
+FMND,Formind Group Inc. - Class A Ordinary Shares,NASDAQ,4.29,4204,980,-46.05,6.7,33290,False,False,down
+YMAT,"J-Star Holding Co., Ltd. - Class A Ordinary Shares",NASDAQ,4.27,1375964,322512,-84.5,1.24,3645831,False,False,down
+MGIH,Millennium Group International Holdings Limited - Ordinary Shares,NASDAQ,4.25,35365,8330,-2.79,1.22,41270,False,False,down
+MGYR,"Magyar Bancorp, Inc. - Common Stock",NASDAQ,4.24,54090,12760,-6.43,20.96,1166029,False,False,down
+IMTE,Integrated Media Technology Limited - Ordinary Shares,NASDAQ,4.22,34482,8169,-9.14,1.8126,72805,False,False,down
+CRAC,Crown Reserve Acquisition Corp. I - Class A Ordinary Shares,NASDAQ,4.15,94070,22685,0.44,10.35,976996,True,False,flat_up
+YDKG,Yueda Digital Holding - Class A Ordinary Share,NASDAQ,4.11,491270,119570,-24.66,0.55,316425,False,False,down
+ENSC,"Ensysce Biosciences, Inc. - Common Stock",NASDAQ,4.08,1069345,262370,-2.5,0.351,370895,False,False,down
+HEPS,D-Market Electronic Services & Trading - American Depositary Shares,NASDAQ,4.06,490785,121000,-35.29,1.65,874498,False,False,down
+PLBY,"Playboy, Inc. - Common Stock",NASDAQ,4.04,4809820,1191245,-38.85,0.691,4318099,False,False,down
+GEG,"Great Elm Group, Inc.  - Common Stock",NASDAQ,4.03,19245,4775,-13.49,1.86,37715,False,False,down
+BDCI,BTC Development Corp. - Class A Ordinary Shares,NASDAQ,4.03,160255,39730,0.69,10.25,1635167,False,False,flat_up
+DGNX,Diginex Limited - Ordinary Shares,NASDAQ,3.96,107138,27085,-1.75,9.53,984339,False,False,down
+LSBK,"Lake Shore Bancorp, Inc. - Common Stock",NASDAQ,3.94,73140,18570,2.94,18.9,1347445,False,False,flat_up
+GSHR,Gesher Acquisition Corp. II - Class A Ordinary Shares,NASDAQ,3.92,284730,72690,2.54,10.92,3066391,True,False,flat_up
+GROW,"U.S. Global Investors, Inc. - Class A Common Stock",NASDAQ,3.91,68215,17445,-9.47,2.2,155780,False,False,down
+TLYS,"Tilly's, Inc. Common Stock",NYSE,3.88,470505,121340,-33.08,2.67,1434589,False,False,down
+SBFG,"SB Financial Group, Inc. - Common Stock",NASDAQ,3.88,68984,17785,-2.96,26.89,1802652,False,False,down
+JAGU,Jaguar Uranium Corp. Class A Common Shares,NYSE American,3.85,305605,79305,-21.54,0.51,153697,False,False,down
+NEWTO,"NewtekOne, Inc. - 8.50% Fixed Rate Senior Notes due 2031",NASDAQ,3.82,1488,390,1.38,25.7,39161,False,False,flat_up
+TMTS,Spartacus Acquisition Corp. II - Class A Ordinary Shares,NASDAQ,3.8,142720,37590,0.4,10.06,1432183,True,False,flat_up
+CABA,"Cabaletta Bio, Inc. - Common Stock",NASDAQ,3.78,17620275,4660565,-59.4,0.38,7386445,False,False,down
+TLIH,Ten-League International Holdings Limited - Ordinary Shares,NASDAQ,3.77,5205,1380,-4.15,5.55,29957,False,False,down
+GROV,"Grove Collaborative Holdings, Inc. Class A Common Stock",NYSE,3.74,258735,69140,-47.43,0.409,138498,False,False,down
+SLBT,SL Science Holding Limited - Ordinary Shares,NASDAQ,3.72,187530,50455,-50.18,0.274,72936,False,False,down
+CRGO,Freightos Limited - Ordinary shares,NASDAQ,3.72,335335,90135,-34.36,0.533,200071,False,False,down
+TOON,"Kartoon Studios, Inc. Common Stock",NYSE American,3.72,721835,194265,-4.04,0.404,342596,False,False,down
+CHAI,"Core AI Holdings, Inc. - Common Shares",NASDAQ,3.64,91350,25077,-40.24,1.47,156100,False,False,down
+OFAL,OFA Group - Class A Ordinary Shares,NASDAQ,3.63,700125,192832,-27.83,1.53,1538329,False,False,down
+DLTH,Duluth Holdings Inc. - Class B Common Stock,NASDAQ,3.58,197180,55045,-25.96,2.71,606520,False,False,down
+CUVL,Clinuvel Pharmaceuticals Limited - American Depositary Shares,NASDAQ,3.55,19345,5450,-24.03,3.51,86198,False,False,down
+SLTE,"Slate Medicines, Inc. - Common Stock",NASDAQ,3.53,154014,43577,-92.47,8.34,7484912,False,False,down
+BEEP,Mobile Infrastructure Corporation - Common Stock,NASDAQ,3.49,57725,16560,-7.98,1.96,104129,False,False,down
+ZKP,Lafayette Digital Acquisition Corp. I - Class A Ordinary Shares,NASDAQ,3.48,121295,34850,0.89,10.16,1226550,True,False,flat_up
+TPCS,TechPrecision Corporation - Common stock,NASDAQ,3.4,66210,19490,-10.17,4.33,293968,False,False,down
+HWBK,"Hawthorn Bancshares, Inc. - Common Stock",NASDAQ,3.4,69225,20375,-0.57,38.49,2686895,False,False,down
+SENEB,Seneca Foods Corp. - Class B Common Stock,NASDAQ,3.38,3230,955,2.71,35.96,113965,False,False,flat_up
+TOP,TOP Financial Group Limited - Class A Ordinary Shares,NASDAQ,3.37,844560,250340,-29.15,11.13,13990211,False,True,down
+FNWD,Finward Bancorp - common stock,NASDAQ,3.37,36449,10810,-12.76,35.725,1384483,False,False,down
+MDBH,"MDB Capital Holdings, LLC - Class A common",NASDAQ,3.37,16860,5010,-2.61,1.12,18674,False,False,down
+HOFT,Hooker Furnishings Corporation - Common Stock,NASDAQ,3.36,148750,44335,-13.45,11.78,1893737,False,False,down
+EDVA,"Endovia Health Sciences, Inc. Common Stock",NYSE American,3.36,1683395,501390,2.78,0.148,262448,False,False,flat_up
+MLKN,"MillerKnoll, Inc. - Common Stock",NASDAQ,3.35,1389350,414395,-33.91,13.1,21950995,False,True,down
+ACGC,ACP Holdings Acquisition Corp. - Class A Ordinary Shares,NASDAQ,3.32,181348,54650,0.89,10.2,1849484,True,False,flat_up
+NEXM,NexMetals Mining Corp. - Common Stock,NASDAQ,3.23,128315,39665,-22.24,0.661,95733,False,False,down
+KLRS,"Kalaris Therapeutics, Inc.  - Common Stock",NASDAQ,3.23,272515,84340,-20.31,1.02,305724,False,False,down
+MKLY,McKinley Acquisition Corporation - Class A Ordinary Shares,NASDAQ,3.23,79280,24540,0.87,10.41,821051,True,False,flat_up
+PRZO,ParaZero Technologies Ltd. - Ordinary Shares,NASDAQ,3.22,40890,12716,-61.51,2.24,144685,False,False,down
+FDVS,Foodverse Holding Limited - Class A Ordinary Shares,NASDAQ,3.22,30122,9355,-23.22,1.67,52529,False,False,down
+NIM,Nuveen Select Maturities Municipal Fund Common Stock,NYSE,3.22,121831,37800,1.03,8.86,1056012,False,False,flat_up
+BHF,"Brighthouse Financial, Inc. - Common Stock",NASDAQ,3.21,2564405,797675,-32.13,27.72,85714767,False,True,down
+BTTC,Black Titan Corp - Ordinary Shares,NASDAQ,3.21,37417,11666,-24.04,1.905,113044,False,False,down
+LSE,"Leishen Energy Holding Co., Ltd. - Class A Ordinary Shares",NASDAQ,3.21,6825,2125,-0.9,4.4,35483,False,False,down
+NOEM,CO2 Energy Transition Corp. - Common Stock,NASDAQ,3.21,3070,955,-0.17,10.59,32518,False,False,down
+KG,"Kestrel Group, Ltd. - Common Stock",NASDAQ,3.19,44235,13880,-14.08,3.05,129466,False,False,down
+APVO,Aptevo Therapeutics Inc. - Common Stock,NASDAQ,3.18,58467,18404,-37.02,2.29,168290,False,False,down
+BWIV,Blue Water Acquisition Corp. IV Class A Ordinary Shares,NYSE,3.18,31595,9920,0.4,10.05,317247,True,False,flat_up
+CFND,C1 Fund Inc. Common Stock,NYSE,3.17,111075,35040,-9.24,1.67,181687,False,False,down
+NCRA,"Nocera, Inc. - common stock",NASDAQ,3.17,29630,9340,-2.27,1.25,43473,False,False,down
+AACP,Apogee Acquisition Corp - Class A Ordinary Shares,NASDAQ,3.16,66920,21170,0.3,10.18,680629,True,False,flat_up
+ALLR,"Allarity Therapeutics, Inc. - Common stock",NASDAQ,3.13,517530,165485,-68.66,0.246,202295,False,False,down
+IHS,IHS Holding Limited Ordinary Shares,NYSE,3.12,1747425,560115,0.83,8.51,14874104,False,False,flat_up
+MEI,"Methode Electronics, Inc. Common Stock",NYSE,3.11,2078630,668465,-25.27,7.63,13688186,False,False,down
+GECCG,Great Elm Capital Corp. - 7.75% Notes Due 2030,NASDAQ,3.11,1538,495,-1.21,24.47,37780,False,False,down
+AIRE,reAlpha Tech Corp. - Common Stock,NASDAQ,3.1,716415,231470,-40.34,0.21,175298,False,False,down
+ARTW,"Art's-Way Manufacturing Co., Inc. - Common Stock",NASDAQ,3.08,10750,3495,-6.37,2.5,27204,False,False,down
+BIPJ,Brookfield Infrastructure Corporation 7.250% Subordinated Notes due 2084,NYSE,3.06,39993,13090,-4.93,19.49,809601,False,False,down
+TPTS,"Terra Property Trust, Inc. 7.00% Senior Secured Notes due 2029",NYSE,3.06,2415,790,-1.96,12.5,32758,False,False,down
+NUR,Nuran Wireless Inc. - Common Shares,NASDAQ,3.05,5952995,1951230,-53.85,0.18,1384520,False,False,down
+FDGX,First Digital Acquisition Corp Ltd. - Class A Ordinary Shares,NASDAQ,3.05,117887,38685,-0.38,10.36,1216272,True,False,down
+AIB,AIB Data Centers Inc. Common Stock,NYSE American,3.04,3000975,987715,-30.91,0.38,1077634,False,False,down
+LVWR,"LiveWire Group, Inc. Common Stock",NYSE,3.03,18554560,6124305,-84.44,0.154,9087799,False,False,down
+MGRE,"Affiliated Managers Group, Inc. 6.750% Junior Subordinated Notes due 2064",NYSE,3.03,132052,43515,1.64,19.88,2621651,False,False,flat_up
+SXTP,"60 Degrees Pharmaceuticals, Inc. - Common Stock",NASDAQ,3.01,432572,143869,-62.45,1.23,1547036,False,False,down
+AGCC,Agencia Comercial Spirits Ltd - Class A Ordinary Share,NASDAQ,3.01,161530,53680,-7.47,9.17,1601459,False,False,down
+HWCPZ,Hancock Whitney Corporation - 6.25% Subordinated Notes due 2060,NASDAQ,3.0,33821,11265,-1.9,18.4622,631626,False,False,down
